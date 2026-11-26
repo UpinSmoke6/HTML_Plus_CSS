@@ -1,0 +1,128 @@
+    
+    :root {
+        --color-primary: #3C4423;
+        --color-secondary: #BA9137;
+        --color-secondary-darker: #8a6d2c;
+        --color-background: #f4f4f4;
+        --color-accent: #F9E4AD;
+        --color-accent-darker: #a77e0d;
+        --color-white: #ffffff;
+
+
+        --font-body: Calibri, sans-serif;
+        --font-heading: 'Poppins', sans-serif;
+    }
+    
+    /* CSS Reset and Base Styles */
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: var(--font-body);
+        line-height: 1.75;
+    }
+
+    /* Header Styling */
+    header {
+        background-color: var(--color-primary);
+        color: var(--color-background);
+        padding: 30px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 3.0em;
+        margin-bottom: 10px;
+        font-family: var(--font-heading);
+        font-weight: 700;
+        font-style: normal;
+    }
+
+    /* Paragraph Styling */
+    p {
+        font-style: italic;
+        font-size: 1.1em;
+        color: #f9e4ad;
+    }
+  
+    /* Navigation */
+    nav {
+        background-color: var(--color-secondary);
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        justify-content: center;
+    }
+
+    nav a {
+        color: var(--color-background);
+        text-decoration: none;
+        display: block;
+        padding: 15px 30px;
+    }
+
+    nav a:hover {
+        background-color: var(--color-secondary-darker);
+        font-weight: 700;
+    }
+
+    /* Main Content Styling */
+    main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+        background-color: var(--color-background); 
+    }
+
+    /*heading Styling*/
+    main h2 {
+        color: var(--color-primary);
+        font-family: var(--font-heading);
+        text-transform: uppercase;
+        text-align: center;
+        padding: 20px 0;
+        margin-bottom: 20px;
+        border-bottom: 2px solid var(--color-secondary);
+        font-size: 2em;
+        font-weight: 700;
+    }
+
+    main h3 {
+        color: var(--color-primary);
+        font-size: 1.4em;
+        margin-bottom: 15px;
+    }
+
+    /* Pricing */
+    .price-list {
+        margin-left: 30px;
+    }
+
+    .price-list li, .price-list dd {
+        font-style: italic;
+        font-size: 1.1em;
+        color: var(--color-accent);
+    }
+
+    .price-list .price {
+        color: var(--color-accent-darker);
+        font-weight: bold;
+    }
+
+    .price-list dt {
+        font-weight: bold;
+        padding-top: 10px;
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        text-align: center;
+        padding: 20px 0;
+        font-size: 0.9em;
+    }

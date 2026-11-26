@@ -1,0 +1,80 @@
+#box {
+    height: 100px;
+    width: 200px;
+    background-color: #0e62e0;
+    transition: 
+        background-color .5s ease, 
+        width .5s ease-out,
+        height .6s ease-out,
+    ;
+}
+
+#box:hover {
+    background-color: #F00;
+    width: 200px;
+    height: 200px;
+    box-shadow: 7px 0px 5px black;
+
+    transition:
+        delay 1s ease, 
+        background-color 5s ease, 
+        width 5s ease-out,
+        height 6s ease-out,
+    ;
+}
+
+#box2 {
+    animation-name: custom;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 2;
+    background-color: #CCC;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px linear;
+}
+
+#freestyle {
+    animation-name: custom2;
+    animation-duration: 10s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 4;
+    background-color: #CCC;
+    height: 100px;
+    width: 100px;
+    opacity: 0; 
+}
+
+
+@keyframes custom {
+    from {
+        background-color: #00f;
+        height: 200px;
+        width: 300px;
+        border-radius: 30px;
+    }
+
+    to {
+        background-color: #0f0;
+        height: 100px;
+        width: 200px;
+        opacity: .50;
+        border-radius: 0px;
+    }
+}
+
+@keyframes custom2 {
+    from {
+        background-color: #0f0;
+        height: 200px;
+        width: 300px;
+        
+    }
+
+    to {
+        background-color: #00f;
+        height: 100px;
+        width: 200px;
+        opacity: .50;
+    }
+}
