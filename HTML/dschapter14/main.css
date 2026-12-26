@@ -1,0 +1,415 @@
+    /* CSS Reset and Base Styles */
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Calibri, sans-serif;
+        line-height: 1.75;
+        background-image: url("banner.jpg");
+        background-size:cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+        display:flex;
+        flex-direction: column;
+    }
+
+
+
+    /* Header Styling */
+    header {
+        background-color: blue;
+        color: white;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 4.0em;
+        margin-bottom: 10px;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 850;
+        font-style: normal;
+        text-shadow: 0 2px 6px #0f0f0f;
+    }
+
+    nav {
+        /* background-color: var(--color-secondary); */
+        background: linear-gradient(to bottom, blue, black);
+    }
+
+    nav ul.list {
+        display: flex;
+        list-style: none;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav li {
+        color: blue;
+        text-decoration: none;
+        display: block;
+        border-radius: 30px 30px 30px 30px;
+        transition: background-color 0.25s linear;
+    }
+
+    nav li:hover {
+        background-color: black;
+        font-weight: 400;
+        transition: background-color 2s linear;
+    }
+
+
+    /* Paragraph Styling */
+    p {
+        font-size: 1.2em;
+        color: white;
+    }
+  
+    header p {
+        color:orange;
+        font-size: 2.0em;
+        font-style: italic;
+    }
+
+    h2 {
+        color: orange;
+        text-decoration: underline;
+        font-family: 'Times New Roman', Times, serif;
+        text-align: center;
+        font-size: 4.0em;
+    }
+
+    h3 {
+        color: orange;
+        font-size: 3.0em;
+    }
+
+    h4 {
+        color: gold;
+        font-size: 2.0em;
+    }
+
+    .callout {
+        width: 50%;
+        margin: 30px auto;
+        padding: 0px 15px 0px 15px;
+        background-color: blue;
+        color: gold;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px black;
+        text-align: center;
+    }
+
+    .callout h2 {
+        color: gold;
+        text-decoration: none;
+        margin-bottom: 10px;
+    }
+
+    .callout p{
+        color: orange;
+        font-size: 1.2em;
+        font-style: italic;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+    }
+
+    .list {
+        list-style: disc inside;
+        text-align: center;
+    }
+
+    .list li {
+        font-weight: bold;
+        text-decoration: underline;
+        color: white;
+        font-size: 1.5em;
+        text-shadow: 0 2px 6px black;
+    }
+
+    .disclaimer {
+        color: gold;
+        text-align: center;
+        text-decoration: underline;
+        text-transform: uppercase;
+        font-size: 1.25em;
+    }
+
+   
+
+    .disclaimer:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        background-color: blue;
+        text-align:center;
+        color: white;
+        padding: 20px;
+        font-size: 0.9em;
+        border-radius: 30px 30px 0px 0px;
+        margin-top: auto;
+    }
+
+    footer a {
+        color: gold;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    footer a:hover{
+        color: white;
+        text-decoration: underline;
+    }
+   
+    /* Table*/
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        margin: 30px auto;
+        border-radius: 25px;
+    }
+    .tools-table {
+        width: 50%;
+        border-collapse: collapse;
+        color: black;
+        text-shadow: 0px 2px 6px black;
+        background-color: wheat;
+        position: relative;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .tools-table th,
+    .tools-table td{
+        border: 2px solid black;
+        font-size: 1.2em;
+    }
+
+    .tools-table thead {
+        background-color: blue;
+        color: white;
+    }
+
+    .tools-table tbody tr {
+        transition: background-color 0.5s ease;
+    }
+
+    .tools-table tbody tr:hover {
+        background-color: gold;
+    }
+
+    .tools-table td img {
+        width: 200px;
+        height: 200px;
+        max-width: 100%;
+        object-fit: contain;
+        display: block;
+        margin: auto;
+        border-radius: 15px;
+        
+    }
+
+    .button-link {
+        background-color: blue;
+        color: white;
+        padding: 5px 10px;
+        text-decoration: none;
+        border-radius: 50px 50px;
+        text-transform: uppercase;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 600;
+        transition: background-color 5s linear;
+    }
+
+    .button-link:hover {
+        background-color: purple;
+    }
+
+    @media (max-width: 800px)
+    {
+        nav ul.list {
+            flex-direction: column;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            color: greenyellow;
+            transform: rotate(180deg);
+        }
+        h2, .banner-overlay h2 {
+            font-size: 2em;
+        }
+
+        h3 {
+            font-size: 1.5em;
+        }
+
+        h4 {
+            font-size: 1.3em;
+        }
+
+        .callout {
+            width: 90%;
+            box-sizing: border-box;
+        }
+
+        .contact-container {
+            flex-direction: column;
+            padding: 15px;
+        }
+        .tools-table {
+                width: 100%;
+                table-layout: fixed;
+                overflow-wrap: anywhere;
+            }
+
+        .tools-table td img {
+            width: 100%;
+            height: auto;
+        }
+
+        .tools-table th,
+        .tools-table td {
+            font-size: 1em;
+            padding: 5px;
+        }
+
+        .form-row input,
+        .form-row select,
+        .form-row textarea {
+            width: 100%;
+        }
+    }
+
+    /*Form Section*/
+
+    .contact-container {
+        display: flex;
+        gap: 40px;
+        padding-bottom: 20px;
+    }
+
+    .contact-container .contact-info,
+    .contact-container .contact-form {
+        flex: 1 1 50%;
+    }
+
+    .contact-container .contact-info a {
+        color: blue;
+    }
+
+    .contact-container .contact-info a:hover {
+        text-decoration: none;
+    }
+    
+    .form-row {
+        margin-bottom: 15px;
+    }
+
+    .form-row label {
+        font-weight: bold;
+        display: block;
+        color: gold;
+        font-size: 2em;
+    }
+
+    .form-row input,
+    .form-row select,
+    .form-row textarea {
+        width: 50%;
+        padding: 8px 10px;
+        border: 1px solid gold;
+        border-radius: 50px 50px;
+        font-size: 1em;
+        box-sizing: border-box;
+    }
+
+    #form-submit {
+        background-color: orange;
+        color: white;
+        border: 0;
+        padding: 10px 20px;
+        border-radius: 15px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+
+    #form-submit:hover{
+        background-color: goldenrod;
+    }
+
+    /* Banner */
+
+    .banner {
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65),
+                        rgba(0,0,0,0.65)),
+        url("images/rasparduino.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: blue;
+}
+
+.banner-overlay {
+    padding: 30px;
+}
+
+.banner-overlay h2 {
+    color: gold;
+    font-size: 4em;
+    text-decoration: none;
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner-overlay p {
+    color: white;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.banner-overlay .button-link {
+    display: inline-block;
+    padding: 15px 30px;
+}
+
+.contact-container address {
+    color: orange;
+}
+
+/* marquee added via AI and curiosity*/
+
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: blue;
+}
+
+.marquee p {
+    display: inline-block;
+    padding-left: 100%;
+    color: gold;
+    font-size: 2em;
+    animation: scroll 15s linear infinite;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}

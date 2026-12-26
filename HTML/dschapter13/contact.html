@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Derek Sathre">
+    <title>The Riverside Cafe - Contact Page</title> 
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+    <header>
+        <h1>The Riverside Cafe</h1>
+        <p>Authentic Minnesota Cuisine since 2025</p>
+    </header>
+        <nav>
+            <ul>
+                <li><a href="./">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="hours.html">Hours & Location</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+
+    <div id="banner" class="hero">
+        <img src="contact-banner.jpg" alt="Contact Us">
+    </div>
+
+    <main>
+                <h2>Contact</h2>
+                <div class="contact-container">
+
+                    <div class="contact-info">
+                        <h3> We would love to hear from you!</h3>
+                        <p>Use this form to ask question, share feedback, or request reservation at The Riverside Cafe</p>
+                        <h3>Visit or call</h3>
+                        <address>123 River Street<br>
+                        Austin, MN
+                        </address>
+
+                        <p>
+                            <strong>Phone:</strong>
+                            <a href="tel:5075553663">(507) 555-3663</a>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <a href="mailto:hello@riversidecafe.com">hello@riversidecafe.com</a>
+                        </p>
+
+                    </div>
+
+                    
+                    <div class="contact-form">
+                        <h3>Send us a message</h3>
+
+                        <form action="#" method="get">
+                            <div class="form-row">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="reason">Reason for Contacting</label>
+                                <select id="reason" name="reason">
+                                    <option value="general">General Question</option>
+                                    <option value="reservation">Meetup</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+
+                            <div class="form-row">
+                                <label for="message">Message or special requests</label>
+                                <textarea id="message" name="message" placeholder="Respond here..."></textarea>
+                            </div>
+
+                            <input type="submit" id="form-submit" value="Send Message">
+                        </form>
+                    </div>
+                </div>
+    </main>
+
+
+<footer>
+    &copy; 2025 The Riverside Cafe&trade; | 123 River Street, Austin, MN | (507) 555-3663
+</footer>
+            
+   
+    
+</body>
+</html>

@@ -1,0 +1,456 @@
+    
+    :root {
+        --color-primary: #3C4423;
+        --color-secondary: #BA9137;
+        --color-secondary-darker: #8a6d2c;
+        --color-background: #f4f4f4;
+        --color-accent: #F9E4AD;
+        --color-accent-darker: #a77e0d;
+        --color-white: #ffffff;
+
+        --border-radius: 12px;
+
+        --font-body: Calibri, sans-serif;
+        --font-heading: 'Poppins', sans-serif;
+    }
+    
+    /* CSS Reset and Base Styles */
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: var(--font-body);
+        line-height: 1.75;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    /* Header Styling */
+    header {
+        background-color: var(--color-primary);
+        color: var(--color-background);
+        padding: 30px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 3.0em;
+        margin-bottom: 10px;
+        font-family: var(--font-heading);
+        font-weight: 700;
+        font-style: normal;
+    }
+
+
+    hr {
+        border: 3px solid;
+        color: var(--color-secondary-darker);
+    }
+
+    /* Paragraph Styling */
+    p {
+        font-style: italic;
+        font-size: 1.1em;
+        color: #000000;
+    }
+
+    p2 {
+        font-style: italic;
+        font-size: 1.1em;
+        color: hsl(0, 12%, 93%);
+    }
+  
+    /* Navigation */
+    nav {
+        /* background-color: var(--color-secondary); */
+        background: linear-gradient(to bottom, var(--color-secondary), var(--color-secondary-darker));
+
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        justify-content: center;
+        flex-direction: row;
+    }
+
+    nav a {
+        color: var(--color-background);
+        text-decoration: none;
+        display: block;
+        padding: 15px 30px;
+        border-radius: var(--border-radius);
+        transition: background-color 0.25s linear;
+    }
+
+    nav a:hover {
+        background-color: var(--color-secondary-darker);
+        font-weight: 700;
+    }
+
+    #banner {
+        width: 100%;
+        height: 200px;
+        margin: 0 auto;
+        object-position: center;
+    }
+
+    #banner img {
+        display: block;
+        width: 100%;
+        height: 50%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* Banner Hero */
+    #banner.hero{
+        position: relative;
+        margin-top: 20px;
+    }
+    #banner.hero img {
+        width: 100%;
+        height: 100%;
+        position: center;
+    }
+    #banner.hero .hero-overlay {
+        position: absolute;
+        inset: 0;        
+        color: var(--color-white);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+        background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0,0,0,0.6));
+        text-align: center;
+    }
+    #banner.hero .hero-overlay h2 {
+        font-family: var(--font-heading);
+        text-transform: uppercase;
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+
+    }
+
+    #banner.hero .hero-overlay p2 {
+        max-width: 650px;
+        text-wrap: pretty;
+
+    }
+
+    #banner.hero .hero-overlay .button-link {
+        margin-top: 30px;
+    }
+
+    .button-link {
+        background-color: var(--color-secondary);
+        color: var(--color-white);
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: var(--border-radius);
+        text-transform: uppercase;
+        font-weight: 600;
+        transition: background-color 0.2s linear;
+    }
+
+    .button-link:hover {
+        background-color: var(--color-secondary-darker);
+    }
+
+
+    /* Main Content Styling */
+    main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+        background-color: var(--color-background);
+        box-shadow: 0 0 30px rgba(0, 0, 0, 45%); 
+        transition: background-color 0.25s linear;
+        flex: 1;
+    }
+
+main:hover {
+    background-color: var(--color-accent);
+}
+
+    /*heading Styling*/
+    main h2 {
+        color: var(--color-primary);
+        font-family: var(--font-heading);
+        text-transform: uppercase;
+        text-align: center;
+        padding: 20px 0;
+        margin-bottom: 20px;
+        border-bottom: 2px solid var(--color-secondary);
+        font-size: 2em;
+        font-weight: 700;
+    }
+
+    main h3 {
+        color: var(--color-primary);
+        font-size: 1.4em;
+        margin-bottom: 15px;
+    }
+
+    /* Pricing */
+    .price-list {
+        margin-left: 30px;
+    }
+
+    .price-list li, .price-list dd {
+        font-style: italic;
+        font-size: 1.1em;
+        color: var(--color-accent-darker);
+    }
+
+    .price-list .price {
+        color: black;
+        font-weight: bold;
+    }
+
+    .price-list dt {
+        font-weight: bold;
+        padding-top: 10px;
+        
+    }
+
+    .price-list dl {
+        font-weight: bold;
+
+    }
+
+    .hours-list li {
+        align-content: center;
+    }
+
+
+ /*blockquote*/
+    blockquote {
+        font-size: 1.4em;
+        color: var(--color-accent-darker);
+        border-left: 5px solid var(--color-secondary-darker);
+        padding: 15px 20px 15px 20px;
+        margin: 20px 20px;
+        border-radius: var(--border-radius);
+        box-shadow: 0 0 15px rgba(0, 0, 0, 25%);
+        transition: var(--color-secondary-darker) 0.4s linear, color 0.4s linear;
+    }
+
+    /* Footer */
+    footer {
+        background-color: var(--color-primary);
+        color: var(--color-accent);
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9em;
+        max-width: auto;
+        border-radius: 30px 30px 0px 0px;
+        position: bottom;
+    }
+
+
+    /*Hours Page*/
+    .info-container{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+        gap: 30px;
+        transition: var(--color-secondary-darker) 0.4s linear, color 0.4s linear;
+    }
+
+    .info-box {
+        flex: 1 1 50%;
+    }
+
+    /* Molie Devices */
+    @media (max-width: 530px) {
+          header h1 {
+            font-size: 2em;
+        }
+       
+        nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-container {
+        flex-direction: column;
+    }
+}
+
+/*Table Styles */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#hours-table {
+    width: 100%;
+    padding: 20px;
+    border-collapse: collapse;
+}
+
+#hours-table tbody th {
+    color: var(--color-primary);
+}
+
+#hours-table tbody td:nth-of-type(even) {
+    background-color: #f4b105;
+    padding: 5px 8px;
+    text-align: left;
+}
+
+#hours-table tbody td:nth-of-type(odd) {
+    background-color: #BA9137;
+    text-align: left;
+    border: 1px solid;
+    padding: 5px 8px;
+}
+
+#hours-table thead {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5em;
+    padding: 20px 20px;
+    border: 1px #BA9137;
+}
+
+#hours-table thead th {
+    text-align: center;
+
+}
+
+#hours-table td {
+    border: 1px solid;
+    padding: 5px 8px;
+}
+
+    .price-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .price-table tr:nth-of-type(even) {
+        background-color: #ffffff;
+        padding: 5px 8px;
+        text-align: left;
+        font-weight: bold;
+    }
+
+    .price-table tr:nth-of-type(odd) {
+        text-align: left;
+        border: 1px solid;
+        padding: 5px 8px;
+        font-weight: bold;
+    }
+
+    .price-table thead {
+        background-color: var(--color-secondary-darker);
+        text-align: auto;
+        font-weight: bold;
+        font-size: 1.5em;
+        padding: 20px 20px;
+        border: 1px #BA9137;
+    }
+
+    .price-table thead tr {
+        background-color: var(--color-secondary-darker);
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.0em;
+        padding: 20px 20px;
+        border: 1px #BA9137;
+    }
+
+    .price-table th {
+        border: 1px solid;
+        text-align: center;
+
+    }
+
+    .price-table td {
+        border: 1px solid;
+        padding: 5px 8px;
+    }
+
+    /* Form Section */
+
+    .contact-container {
+
+        display: flex;
+        gap: 30px;
+        padding-bottom: 30px;
+
+    }
+
+    .contact-container .contact-info, 
+    .contact-container .contact-form {
+        flex: 1 1 50%;
+    }
+
+    .contact-container .contact-info a {
+        color: var(--color-primary)
+    }
+
+    .contact-container .contact-info a:hover {
+        text-decoration: none;
+    }
+
+    .form-row {
+        margin-bottom: 15px;
+    }
+
+    .form-row label {
+        font-weight: bold;
+        display: block;
+        color: var(--color-primary);
+        font-weight: 2em;
+    }
+
+    .form-row input,
+    .form-row select,
+    .form-row textarea {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid var(--color-secondary);
+        border-radius: var(--border-radius);
+        font-size: 1em;
+        font-family: var(--font-body);
+        box-sizing: border-box;
+    }
+
+    #form-submit {
+        background-color: var(--color-secondary);
+        color: var(--color-white);
+        border: 0;
+        padding: 10px 20px;
+        border-radius: var(--border-radius);
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+
+    #form-submit:hover{
+        background-color: var(--color-secondary-darker);
+    }
+
+    /* Utilities */
+
+.text-center {
+    text-align: center;
+
+}
+
+.hero-description {
+    color: var(--color-white);
+    max-width: 650px;
+    text-wrap: pretty;
+}
+
+.warning {
+    color: #d8db08;
+}
